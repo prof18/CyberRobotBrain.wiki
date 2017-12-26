@@ -14,4 +14,4 @@ The **UUID of the Attribute** dedicated to the movement is: `0000fff5-0000-1000-
 
 `byte[] right = {0x31, 0x32, 0x44, 0x33, 0x53, 0x2d, 0x31}; `
 
-More information can be found in the [Android Documentation of Bluetooth Low Energy](https://developer.android.com/guide/topics/connectivity/bluetooth-le.html)
+More information about Bluetooth Low Energy can be found in the [Android Documentation](https://developer.android.com/guide/topics/connectivity/bluetooth-le.html)
